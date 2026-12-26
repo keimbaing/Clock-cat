@@ -3,7 +3,7 @@
 - download python new version
 - add pillow + tzadata
       open Terminal:
-      pip install pillow tzdata
+      python -m pip install pillow tzdata
 ```
 --------------------
 ```
